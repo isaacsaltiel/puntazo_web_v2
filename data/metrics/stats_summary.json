@@ -1,34 +1,97 @@
 {
-  "generado_el": "2026-12-04T07:13:44.490753+00:00",
+  "generado_el": "2026-12-04T12:57:38.671950+00:00",
   "totales": {
-    "videos_historico": 8876,
-    "dias_con_videos": 387,
+    "videos_historico": 8907,
+    "dias_con_videos": 388,
     "clubs_activos": 10,
     "clubs": 5,
     "canchas": 21,
     "lados": 23,
-    "videos_activos": 38,
-    "videos_vitrina": 369
+    "videos_activos": 35,
+    "videos_vitrina": 371
   },
   "historial": [
     {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "loc": "wellstreet-pickleball",
       "can": "cancha1",
       "lado": "ladoa",
-      "count": 2
+      "count": 1
     },
     {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "loc": "wellstreet-pickleball",
       "can": "cancha2",
       "lado": "ladoa",
       "count": 1
     },
     {
+      "fecha": "2026-12-04",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha4",
+      "lado": "ladoa",
+      "count": 1
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "lado": "ladoa",
+      "count": 4
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "lado": "ladoa",
+      "count": 4
+    },
+    {
       "fecha": "2026-12-03",
       "loc": "breakpoint",
       "can": "cancha3",
+      "lado": "ladoa",
+      "count": 1
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "breakpoint",
+      "can": "cancha2",
+      "lado": "ladoa",
+      "count": 16
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "interpadel",
+      "can": "cancha5",
+      "lado": "ladoa",
+      "count": 2
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "interpadel",
+      "can": "cancha3",
+      "lado": "ladoa",
+      "count": 1
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha3",
+      "lado": "ladoa",
+      "count": 2
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "lado": "ladoa",
+      "count": 1
+    },
+    {
+      "fecha": "2026-12-03",
+      "loc": "breakpoint",
+      "can": "cancha4",
       "lado": "ladoa",
       "count": 1
     },
@@ -12798,7 +12861,7 @@
     {
       "id": "Interpadel",
       "nombre": "Interpadel",
-      "total_videos_activos": 4,
+      "total_videos_activos": 3,
       "canchas": [
         {
           "id": "Cancha3",
@@ -12810,7 +12873,7 @@
               "nombre": "Lado A",
               "count_activos": 1,
               "count_vitrina": 25,
-              "generado_el": "2026-12-04T00:37:41.507124+00:00",
+              "generado_el": "2026-12-04T12:47:59.231047+00:00",
               "videos": [
                 "Interpadel_Cancha3_LadoA_03122026_183141.mp4"
               ],
@@ -12847,18 +12910,17 @@
         {
           "id": "Cancha4",
           "nombre": "Cancha 4",
-          "total_videos_activos": 1,
+          "total_videos_activos": 0,
           "lados": [
             {
               "id": "LadoA",
               "nombre": "Lado A",
-              "count_activos": 1,
-              "count_vitrina": 24,
-              "generado_el": "2026-12-03T17:46:58.023638+00:00",
-              "videos": [
-                "Interpadel_Cancha4_LadoA_02122026_200001.mp4"
-              ],
+              "count_activos": 0,
+              "count_vitrina": 25,
+              "generado_el": "2026-12-04T12:49:05.749849+00:00",
+              "videos": [],
               "videos_vitrina": [
+                "Interpadel_Cancha4_LadoA_02122026_200001.mp4",
                 "Interpadel_Cancha4_LadoA_01122026_223620.mp4",
                 "Interpadel_Cancha4_LadoA_01122026_215851.mp4",
                 "Interpadel_Cancha4_LadoA_01122026_214753.mp4",
@@ -12897,7 +12959,7 @@
               "nombre": "Lado A",
               "count_activos": 2,
               "count_vitrina": 8,
-              "generado_el": "2026-12-04T00:24:26.662796+00:00",
+              "generado_el": "2026-12-04T12:50:09.183458+00:00",
               "videos": [
                 "Interpadel_Cancha5_LadoA_03122026_181831.mp4",
                 "Interpadel_Cancha5_LadoA_03122026_181211.mp4"
@@ -12925,7 +12987,7 @@
               "nombre": "Lado A",
               "count_activos": 0,
               "count_vitrina": 10,
-              "generado_el": "2026-12-03T17:48:32.870502+00:00",
+              "generado_el": "2026-12-04T12:50:38.013855+00:00",
               "videos": [],
               "videos_vitrina": [
                 "Interpadel_Cancha6_LadoA_01122026_190608.mp4",
@@ -12947,25 +13009,25 @@
     {
       "id": "BreakPoint",
       "nombre": "BreakPoint",
-      "total_videos_activos": 22,
+      "total_videos_activos": 20,
       "canchas": [
         {
           "id": "Cancha1",
           "nombre": "Cancha 1",
-          "total_videos_activos": 3,
+          "total_videos_activos": 1,
           "lados": [
             {
               "id": "LadoA",
               "nombre": "Lado A",
-              "count_activos": 3,
+              "count_activos": 1,
               "count_vitrina": 71,
-              "generado_el": "2026-12-04T02:55:16.544885+00:00",
+              "generado_el": "2026-12-04T12:51:06.588509+00:00",
               "videos": [
-                "BreakPoint_Cancha1_LadoA_03122026_205233.mp4",
-                "BreakPoint_Cancha1_LadoA_02122026_231533.mp4",
-                "BreakPoint_Cancha1_LadoA_02122026_205855.mp4"
+                "BreakPoint_Cancha1_LadoA_03122026_205233.mp4"
               ],
               "videos_vitrina": [
+                "BreakPoint_Cancha1_LadoA_02122026_231533.mp4",
+                "BreakPoint_Cancha1_LadoA_02122026_205855.mp4",
                 "BreakPoint_Cancha1_LadoA_02122026_192806.mp4",
                 "BreakPoint_Cancha1_LadoA_02122026_191454.mp4",
                 "BreakPoint_Cancha1_LadoA_02122026_190616.mp4",
@@ -13034,9 +13096,7 @@
                 "BreakPoint_Cancha1_LadoA_19112026_233700.mp4",
                 "BreakPoint_Cancha1_LadoA_20112026_143358.mp4",
                 "BreakPoint_Cancha1_LadoA_20112026_141508.mp4",
-                "BreakPoint_Cancha1_LadoA_20112026_075656.mp4",
-                "BreakPoint_Cancha1_LadoA_19112026_123500.mp4",
-                "BreakPoint_Cancha1_LadoA_19112026_210150.mp4"
+                "BreakPoint_Cancha1_LadoA_20112026_075656.mp4"
               ]
             }
           ]
@@ -13051,7 +13111,7 @@
               "nombre": "Lado A",
               "count_activos": 16,
               "count_vitrina": 17,
-              "generado_el": "2026-12-04T02:05:02.088248+00:00",
+              "generado_el": "2026-12-04T12:54:00.891381+00:00",
               "videos": [
                 "BreakPoint_Cancha2_LadoA_02122026_224000.mp4",
                 "BreakPoint_Cancha2_LadoA_02122026_222800.mp4",
@@ -13101,13 +13161,14 @@
               "id": "LadoA",
               "nombre": "Lado A",
               "count_activos": 2,
-              "count_vitrina": 22,
-              "generado_el": "2026-12-03T17:52:43.433022+00:00",
+              "count_vitrina": 23,
+              "generado_el": "2026-12-04T12:56:29.071451+00:00",
               "videos": [
-                "BreakPoint_Cancha3_LadoA_03122026_112328.mp4",
-                "BreakPoint_Cancha3_LadoA_02122026_191111.mp4"
+                "BreakPoint_Cancha3_LadoA_04122026_065346.mp4",
+                "BreakPoint_Cancha3_LadoA_03122026_112328.mp4"
               ],
               "videos_vitrina": [
+                "BreakPoint_Cancha3_LadoA_02122026_191111.mp4",
                 "BreakPoint_Cancha3_LadoA_30112026_072225.mp4",
                 "BreakPoint_Cancha3_LadoA_25112026_214954.mp4",
                 "BreakPoint_Cancha3_LadoA_25112026_214936.mp4",
@@ -13144,7 +13205,7 @@
               "nombre": "Lado A",
               "count_activos": 1,
               "count_vitrina": 10,
-              "generado_el": "2026-12-04T04:27:03.143412+00:00",
+              "generado_el": "2026-12-04T12:56:28.338699+00:00",
               "videos": [
                 "BreakPoint_Cancha4_LadoA_03122026_213400.mp4"
               ],
@@ -13173,7 +13234,7 @@
               "nombre": "Lado A",
               "count_activos": 0,
               "count_vitrina": 11,
-              "generado_el": "2026-12-03T17:54:11.414258+00:00",
+              "generado_el": "2026-12-04T12:57:00.462080+00:00",
               "videos": [],
               "videos_vitrina": [
                 "BreakPoint_Cancha5_LadoA_01122026_193400.mp4",
@@ -13208,7 +13269,7 @@
               "nombre": "Lado A",
               "count_activos": 0,
               "count_vitrina": 10,
-              "generado_el": "2026-12-03T17:54:41.581458+00:00",
+              "generado_el": "2026-12-04T12:57:31.283917+00:00",
               "videos": [],
               "videos_vitrina": [
                 "BreakPoint_Cancha5_LadoA_19012026_155715.mp4",
