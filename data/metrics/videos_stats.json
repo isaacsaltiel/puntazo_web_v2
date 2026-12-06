@@ -685,6 +685,12 @@
       "count": 16
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-05",
+      "count": 16
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "date": "2025-08-29",
@@ -868,12 +874,6 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "date": "2026-11-23",
-      "count": 14
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha1",
-      "date": "2026-12-05",
       "count": 14
     },
     {
@@ -2842,6 +2842,12 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "date": "2026-12-02",
+      "count": 6
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha2",
+      "date": "2026-12-06",
       "count": 6
     },
     {
@@ -10463,6 +10469,18 @@
       "can": "cancha1",
       "date": "2026-12-05",
       "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-06",
+      "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-06",
+      "count": 1
     }
   ],
   "by_hour_per_cancha": [
@@ -10470,7 +10488,7 @@
       "loc": "breakpoint",
       "can": "cancha2",
       "hour": "09",
-      "count": 147
+      "count": 150
     },
     {
       "loc": "scorpion",
@@ -10518,7 +10536,7 @@
       "loc": "breakpoint",
       "can": "cancha2",
       "hour": "10",
-      "count": 90
+      "count": 93
     },
     {
       "loc": "breakpoint",
@@ -10689,6 +10707,12 @@
       "count": 60
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "hour": "22",
+      "count": 60
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "hour": "17",
@@ -10697,12 +10721,6 @@
     {
       "loc": "breakpoint",
       "can": "cancha3",
-      "hour": "22",
-      "count": 59
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha1",
       "hour": "22",
       "count": 59
     },
@@ -10840,6 +10858,12 @@
     },
     {
       "loc": "breakpoint",
+      "can": "cancha3",
+      "hour": "10",
+      "count": 47
+    },
+    {
+      "loc": "breakpoint",
       "can": "cancha4",
       "hour": "12",
       "count": 47
@@ -10866,12 +10890,6 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "hour": "21",
-      "count": 46
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha3",
-      "hour": "10",
       "count": 46
     },
     {
@@ -10912,6 +10930,12 @@
     },
     {
       "loc": "breakpoint",
+      "can": "cancha1",
+      "hour": "10",
+      "count": 39
+    },
+    {
+      "loc": "breakpoint",
       "can": "cancha5",
       "hour": "22",
       "count": 39
@@ -10920,12 +10944,6 @@
       "loc": "scorpion",
       "can": "cancha2",
       "hour": "14",
-      "count": 38
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "10",
       "count": 38
     },
     {
@@ -11433,6 +11451,12 @@
       "count": 16
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "hour": "23",
+      "count": 16
+    },
+    {
       "loc": "interpadel",
       "can": "cancha6",
       "hour": "00",
@@ -11484,12 +11508,6 @@
       "loc": "breakpoint",
       "can": "cancha4",
       "hour": "18",
-      "count": 15
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "23",
       "count": 15
     },
     {
@@ -28964,7 +28982,7 @@
       "can": "cancha1",
       "date": "2026-12-05",
       "counts_por_lado": {
-        "ladoa": 14
+        "ladoa": 16
       },
       "diff": 0
     },
@@ -28976,7 +28994,34 @@
         "ladoa": 1
       },
       "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha2",
+      "date": "2026-12-06",
+      "counts_por_lado": {
+        "ladoa": 6
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-06",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-06",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-06T04:33:27.663870+00:00"
+  "generated_at_utc": "2026-12-06T16:39:45.386987+00:00"
 }
