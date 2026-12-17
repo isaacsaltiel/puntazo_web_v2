@@ -1,16 +1,37 @@
 {
-  "generado_el": "2026-12-17T14:37:24.122820+00:00",
+  "generado_el": "2026-12-17T14:51:19.622347+00:00",
   "totales": {
-    "videos_historico": 9216,
-    "dias_con_videos": 400,
+    "videos_historico": 9228,
+    "dias_con_videos": 401,
     "clubs_activos": 10,
     "clubs": 5,
     "canchas": 21,
     "lados": 23,
-    "videos_activos": 36,
+    "videos_activos": 35,
     "videos_vitrina": 439
   },
   "historial": [
+    {
+      "fecha": "2026-12-17",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "lado": "ladoa",
+      "count": 3
+    },
+    {
+      "fecha": "2026-12-17",
+      "loc": "interpadel",
+      "can": "cancha4",
+      "lado": "ladoa",
+      "count": 2
+    },
+    {
+      "fecha": "2026-12-17",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "lado": "ladoa",
+      "count": 1
+    },
     {
       "fecha": "2026-12-16",
       "loc": "breakpoint",
@@ -44,7 +65,7 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "lado": "ladoa",
-      "count": 3
+      "count": 6
     },
     {
       "fecha": "2026-12-16",
@@ -58,7 +79,7 @@
       "loc": "wellstreet-pickleball",
       "can": "cancha1",
       "lado": "ladoa",
-      "count": 1
+      "count": 2
     },
     {
       "fecha": "2026-12-16",
@@ -66,6 +87,13 @@
       "can": "cancha6",
       "lado": "ladoa",
       "count": 3
+    },
+    {
+      "fecha": "2026-12-16",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha4",
+      "lado": "ladoa",
+      "count": 2
     },
     {
       "fecha": "2026-12-15",
@@ -13456,23 +13484,21 @@
     {
       "id": "Interpadel",
       "nombre": "Interpadel",
-      "total_videos_activos": 18,
+      "total_videos_activos": 16,
       "canchas": [
         {
           "id": "Cancha3",
           "nombre": "Cancha 3",
-          "total_videos_activos": 3,
+          "total_videos_activos": 1,
           "lados": [
             {
               "id": "LadoA",
               "nombre": "Lado A",
-              "count_activos": 3,
+              "count_activos": 1,
               "count_vitrina": 21,
-              "generado_el": "2026-12-17T04:30:55.248388+00:00",
+              "generado_el": "2026-12-17T14:50:14.855124+00:00",
               "videos": [
-                "Interpadel_Cancha3_LadoA_16122026_090458.mp4",
-                "Interpadel_Cancha3_LadoA_16122026_082854.mp4",
-                "Interpadel_Cancha3_LadoA_16122026_082831.mp4"
+                "Interpadel_Cancha3_LadoA_16122026_090458.mp4"
               ],
               "videos_vitrina": [
                 "Interpadel_Cancha3_LadoA_15122026_170055.mp4",
@@ -14042,7 +14068,7 @@
     {
       "id": "WellStreet-Pickleball",
       "nombre": "WellStreet - Pickleball",
-      "total_videos_activos": 9,
+      "total_videos_activos": 10,
       "canchas": [
         {
           "id": "Cancha1",
@@ -14091,15 +14117,16 @@
         {
           "id": "Cancha2",
           "nombre": "Cancha 2",
-          "total_videos_activos": 1,
+          "total_videos_activos": 2,
           "lados": [
             {
               "id": "LadoA",
               "nombre": "Lado A",
-              "count_activos": 1,
+              "count_activos": 2,
               "count_vitrina": 12,
-              "generado_el": "2026-12-17T14:12:28.193965+00:00",
+              "generado_el": "2026-12-17T14:50:38.571444+00:00",
               "videos": [
+                "WellStreet-Pickleball_Cancha2_LadoA_PARTIDO_PLSW8fa1_16122026_182000.mp4",
                 "WellStreet-Pickleball_Cancha2_LadoA_PARTIDO_PLSWd394_16122026_180000.mp4"
               ],
               "videos_vitrina": [
