@@ -2911,6 +2911,12 @@
       "count": 6
     },
     {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "date": "2026-12-17",
+      "count": 6
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "date": "2025-10-13",
@@ -5780,7 +5786,7 @@
     },
     {
       "loc": "wellstreet-pickleball",
-      "can": "cancha1",
+      "can": "cancha2",
       "date": "2026-12-17",
       "count": 3
     },
@@ -10933,8 +10939,8 @@
       "count": 1
     },
     {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha2",
+      "loc": "breakpoint",
+      "can": "cancha3",
       "date": "2026-12-17",
       "count": 1
     }
@@ -11080,15 +11086,15 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha4",
-      "hour": "07",
+      "can": "cancha3",
+      "hour": "12",
       "count": 70
     },
     {
       "loc": "breakpoint",
-      "can": "cancha3",
-      "hour": "12",
-      "count": 69
+      "can": "cancha4",
+      "hour": "07",
+      "count": 70
     },
     {
       "loc": "scorpion",
@@ -11651,7 +11657,19 @@
     {
       "loc": "wellstreet-pickleball",
       "can": "cancha1",
+      "hour": "14",
+      "count": 24
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
       "hour": "17",
+      "count": 24
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "hour": "12",
       "count": 24
     },
     {
@@ -11679,18 +11697,6 @@
       "count": 23
     },
     {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha1",
-      "hour": "14",
-      "count": 23
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha1",
-      "hour": "12",
-      "count": 23
-    },
-    {
       "loc": "scorpion",
       "can": "cancha2",
       "hour": "08",
@@ -11787,6 +11793,12 @@
       "count": 20
     },
     {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "hour": "13",
+      "count": 20
+    },
+    {
       "loc": "wellstreet-padel",
       "can": "cancha2",
       "hour": "02",
@@ -11826,12 +11838,6 @@
       "loc": "wellstreet-pickleball",
       "can": "cancha1",
       "hour": "15",
-      "count": 19
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha1",
-      "hour": "13",
       "count": 19
     },
     {
@@ -12027,6 +12033,12 @@
       "count": 15
     },
     {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "hour": "08",
+      "count": 15
+    },
+    {
       "loc": "wellstreet-padel",
       "can": "cancha2",
       "hour": "09",
@@ -12072,12 +12084,6 @@
       "loc": "interpadel",
       "can": "cancha5",
       "hour": "22",
-      "count": 14
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha2",
-      "hour": "08",
       "count": 14
     },
     {
@@ -12579,6 +12585,12 @@
       "count": 8
     },
     {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "hour": "09",
+      "count": 8
+    },
+    {
       "loc": "breakpoint",
       "can": "cancha4",
       "hour": "01",
@@ -12672,12 +12684,6 @@
       "loc": "wellstreet-pickleball",
       "can": "cancha4",
       "hour": "07",
-      "count": 7
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha2",
-      "hour": "09",
       "count": 7
     },
     {
@@ -30164,7 +30170,7 @@
       "can": "cancha1",
       "date": "2026-12-17",
       "counts_por_lado": {
-        "ladoa": 3
+        "ladoa": 6
       },
       "diff": 0
     },
@@ -30182,10 +30188,19 @@
       "can": "cancha2",
       "date": "2026-12-17",
       "counts_por_lado": {
+        "ladoa": 3
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-17",
+      "counts_por_lado": {
         "ladoa": 1
       },
       "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-17T14:42:39.571450+00:00"
+  "generated_at_utc": "2026-12-17T20:05:17.042784+00:00"
 }
