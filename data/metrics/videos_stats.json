@@ -7675,6 +7675,12 @@
       "count": 2
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-18",
+      "count": 2
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "date": "2025-09-10",
@@ -10949,6 +10955,12 @@
       "can": "cancha3",
       "date": "2026-12-17",
       "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-18",
+      "count": 1
     }
   ],
   "by_hour_per_cancha": [
@@ -11038,15 +11050,15 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha3",
-      "hour": "21",
+      "can": "cancha1",
+      "hour": "09",
       "count": 77
     },
     {
       "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "09",
-      "count": 76
+      "can": "cancha3",
+      "hour": "21",
+      "count": 77
     },
     {
       "loc": "breakpoint",
@@ -11103,15 +11115,15 @@
       "count": 70
     },
     {
-      "loc": "scorpion",
-      "can": "cancha1",
-      "hour": "19",
-      "count": 68
-    },
-    {
       "loc": "breakpoint",
       "can": "cancha3",
       "hour": "09",
+      "count": 69
+    },
+    {
+      "loc": "scorpion",
+      "can": "cancha1",
+      "hour": "19",
       "count": 68
     },
     {
@@ -11242,6 +11254,12 @@
     },
     {
       "loc": "breakpoint",
+      "can": "cancha1",
+      "hour": "08",
+      "count": 55
+    },
+    {
+      "loc": "breakpoint",
       "can": "cancha3",
       "hour": "08",
       "count": 54
@@ -11250,12 +11268,6 @@
       "loc": "breakpoint",
       "can": "cancha4",
       "hour": "21",
-      "count": 54
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "08",
       "count": 54
     },
     {
@@ -30215,7 +30227,25 @@
         "ladoa": 3
       },
       "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-18",
+      "counts_por_lado": {
+        "ladoa": 2
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-18",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-18T14:28:47.433545+00:00"
+  "generated_at_utc": "2026-12-18T20:11:49.268785+00:00"
 }
