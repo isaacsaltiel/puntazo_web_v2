@@ -2365,6 +2365,12 @@
       "count": 7
     },
     {
+      "loc": "interpadel",
+      "can": "cancha3",
+      "date": "2026-12-18",
+      "count": 7
+    },
+    {
       "loc": "testclub",
       "can": "testcancha",
       "date": "2025-07-16",
@@ -5797,6 +5803,12 @@
       "count": 3
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-18",
+      "count": 3
+    },
+    {
       "loc": "vistahorizonte",
       "can": "vistadelaslomas",
       "date": "2025-06-23",
@@ -7676,7 +7688,7 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha1",
+      "can": "cancha3",
       "date": "2026-12-18",
       "count": 2
     },
@@ -10957,8 +10969,8 @@
       "count": 1
     },
     {
-      "loc": "breakpoint",
-      "can": "cancha3",
+      "loc": "interpadel",
+      "can": "cancha6",
       "date": "2026-12-18",
       "count": 1
     }
@@ -11244,7 +11256,7 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "hour": "20",
-      "count": 57
+      "count": 58
     },
     {
       "loc": "scorpion",
@@ -11344,6 +11356,12 @@
     },
     {
       "loc": "breakpoint",
+      "can": "cancha3",
+      "hour": "20",
+      "count": 48
+    },
+    {
+      "loc": "breakpoint",
       "can": "cancha2",
       "hour": "21",
       "count": 48
@@ -11352,12 +11370,6 @@
       "loc": "interpadel",
       "can": "cancha3",
       "hour": "10",
-      "count": 47
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha3",
-      "hour": "20",
       "count": 47
     },
     {
@@ -11727,6 +11739,12 @@
       "count": 22
     },
     {
+      "loc": "interpadel",
+      "can": "cancha3",
+      "hour": "14",
+      "count": 22
+    },
+    {
       "loc": "breakpoint",
       "can": "cancha4",
       "hour": "17",
@@ -11791,12 +11809,6 @@
       "can": "cancha1",
       "hour": "07",
       "count": 21
-    },
-    {
-      "loc": "interpadel",
-      "can": "cancha3",
-      "hour": "14",
-      "count": 20
     },
     {
       "loc": "breakpoint",
@@ -12102,6 +12114,12 @@
       "loc": "interpadel",
       "can": "cancha5",
       "hour": "22",
+      "count": 14
+    },
+    {
+      "loc": "interpadel",
+      "can": "cancha3",
+      "hour": "15",
       "count": 14
     },
     {
@@ -12513,12 +12531,6 @@
       "count": 9
     },
     {
-      "loc": "interpadel",
-      "can": "cancha3",
-      "hour": "15",
-      "count": 9
-    },
-    {
       "loc": "wellstreet-pickleball",
       "can": "cancha3",
       "hour": "04",
@@ -12675,6 +12687,12 @@
       "count": 7
     },
     {
+      "loc": "interpadel",
+      "can": "cancha6",
+      "hour": "15",
+      "count": 7
+    },
+    {
       "loc": "wellstreet-pickleball",
       "can": "cancha4",
       "hour": "01",
@@ -12792,12 +12810,6 @@
       "loc": "interpadel",
       "can": "cancha5",
       "hour": "14",
-      "count": 6
-    },
-    {
-      "loc": "interpadel",
-      "can": "cancha6",
-      "hour": "15",
       "count": 6
     },
     {
@@ -30233,7 +30245,7 @@
       "can": "cancha1",
       "date": "2026-12-18",
       "counts_por_lado": {
-        "ladoa": 2
+        "ladoa": 3
       },
       "diff": 0
     },
@@ -30242,10 +30254,28 @@
       "can": "cancha3",
       "date": "2026-12-18",
       "counts_por_lado": {
+        "ladoa": 2
+      },
+      "diff": 0
+    },
+    {
+      "loc": "interpadel",
+      "can": "cancha3",
+      "date": "2026-12-18",
+      "counts_por_lado": {
+        "ladoa": 7
+      },
+      "diff": 0
+    },
+    {
+      "loc": "interpadel",
+      "can": "cancha6",
+      "date": "2026-12-18",
+      "counts_por_lado": {
         "ladoa": 1
       },
       "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-18T20:11:49.268785+00:00"
+  "generated_at_utc": "2026-12-19T02:52:46.822719+00:00"
 }
