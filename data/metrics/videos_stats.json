@@ -10979,6 +10979,12 @@
       "can": "cancha1",
       "date": "2026-12-19",
       "count": 1
+    },
+    {
+      "loc": "wellstreet-padel",
+      "can": "cancha2",
+      "date": "2026-12-19",
+      "count": 1
     }
   ],
   "by_hour_per_cancha": [
@@ -12819,6 +12825,12 @@
       "count": 6
     },
     {
+      "loc": "wellstreet-padel",
+      "can": "cancha2",
+      "hour": "13",
+      "count": 6
+    },
+    {
       "loc": "wellstreet-pickleball",
       "can": "cancha5",
       "hour": "17",
@@ -12948,12 +12960,6 @@
       "loc": "wellstreet-pickleball",
       "can": "cancha6",
       "hour": "23",
-      "count": 5
-    },
-    {
-      "loc": "wellstreet-padel",
-      "can": "cancha2",
-      "hour": "13",
       "count": 5
     },
     {
@@ -30290,7 +30296,16 @@
         "ladoa": 1
       },
       "diff": 0
+    },
+    {
+      "loc": "wellstreet-padel",
+      "can": "cancha2",
+      "date": "2026-12-19",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-19T13:40:32.484761+00:00"
+  "generated_at_utc": "2026-12-19T19:23:58.263686+00:00"
 }
