@@ -10991,6 +10991,12 @@
       "can": "cancha2",
       "date": "2026-12-19",
       "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-21",
+      "count": 1
     }
   ],
   "by_hour_per_cancha": [
@@ -11286,7 +11292,7 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "hour": "08",
-      "count": 55
+      "count": 56
     },
     {
       "loc": "breakpoint",
@@ -30320,7 +30326,16 @@
         "ladoa": 2
       },
       "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-21",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-21T02:53:38.322764+00:00"
+  "generated_at_utc": "2026-12-21T17:20:18.788256+00:00"
 }
