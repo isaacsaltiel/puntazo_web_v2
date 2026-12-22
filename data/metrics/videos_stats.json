@@ -7711,6 +7711,12 @@
       "count": 2
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-21",
+      "count": 2
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "date": "2025-09-10",
@@ -11011,9 +11017,27 @@
       "count": 1
     },
     {
-      "loc": "breakpoint",
-      "can": "cancha3",
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
       "date": "2026-12-21",
+      "count": 1
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "date": "2026-12-21",
+      "count": 1
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "date": "2026-12-22",
+      "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha4",
+      "date": "2026-12-22",
       "count": 1
     }
   ],
@@ -11254,6 +11278,12 @@
     },
     {
       "loc": "breakpoint",
+      "can": "cancha3",
+      "hour": "22",
+      "count": 61
+    },
+    {
+      "loc": "breakpoint",
       "can": "cancha2",
       "hour": "17",
       "count": 60
@@ -11262,12 +11292,6 @@
       "loc": "breakpoint",
       "can": "cancha1",
       "hour": "20",
-      "count": 60
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha3",
-      "hour": "22",
       "count": 60
     },
     {
@@ -11331,15 +11355,15 @@
       "count": 54
     },
     {
-      "loc": "interpadel",
-      "can": "cancha3",
-      "hour": "09",
-      "count": 53
-    },
-    {
       "loc": "breakpoint",
       "can": "cancha4",
       "hour": "08",
+      "count": 54
+    },
+    {
+      "loc": "interpadel",
+      "can": "cancha3",
+      "hour": "09",
       "count": 53
     },
     {
@@ -11541,6 +11565,12 @@
       "count": 34
     },
     {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "hour": "01",
+      "count": 34
+    },
+    {
       "loc": "scorpion",
       "can": "cancha2",
       "hour": "09",
@@ -11550,12 +11580,6 @@
       "loc": "interpadel",
       "can": "cancha5",
       "hour": "20",
-      "count": 33
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha1",
-      "hour": "01",
       "count": 33
     },
     {
@@ -11595,6 +11619,12 @@
       "count": 31
     },
     {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "hour": "22",
+      "count": 31
+    },
+    {
       "loc": "interpadel",
       "can": "cancha3",
       "hour": "19",
@@ -11610,12 +11640,6 @@
       "loc": "wellstreet-pickleball",
       "can": "cancha1",
       "hour": "19",
-      "count": 30
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha1",
-      "hour": "22",
       "count": 30
     },
     {
@@ -12016,6 +12040,12 @@
     },
     {
       "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "hour": "23",
+      "count": 16
+    },
+    {
+      "loc": "wellstreet-pickleball",
       "can": "cancha1",
       "hour": "08",
       "count": 16
@@ -12096,12 +12126,6 @@
       "loc": "wellstreet-pickleball",
       "can": "cancha1",
       "hour": "06",
-      "count": 15
-    },
-    {
-      "loc": "wellstreet-pickleball",
-      "can": "cancha2",
-      "hour": "23",
       "count": 15
     },
     {
@@ -30377,10 +30401,46 @@
       "can": "cancha3",
       "date": "2026-12-21",
       "counts_por_lado": {
+        "ladoa": 2
+      },
+      "diff": 0
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "date": "2026-12-21",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha2",
+      "date": "2026-12-21",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
+    },
+    {
+      "loc": "wellstreet-pickleball",
+      "can": "cancha1",
+      "date": "2026-12-22",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha4",
+      "date": "2026-12-22",
+      "counts_por_lado": {
         "ladoa": 1
       },
       "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-22T04:37:46.959366+00:00"
+  "generated_at_utc": "2026-12-22T15:22:08.274861+00:00"
 }
