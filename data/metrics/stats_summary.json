@@ -1,5 +1,5 @@
 {
-  "generado_el": "2026-12-22T03:58:52.756909+00:00",
+  "generado_el": "2026-12-22T04:29:59.439713+00:00",
   "totales": {
     "videos_historico": 9262,
     "dias_con_videos": 405,
@@ -7,8 +7,8 @@
     "clubs": 5,
     "canchas": 21,
     "lados": 23,
-    "videos_activos": 10,
-    "videos_vitrina": 398
+    "videos_activos": 11,
+    "videos_vitrina": 389
   },
   "historial": [
     {
@@ -13689,7 +13689,7 @@
     {
       "id": "BreakPoint",
       "nombre": "BreakPoint",
-      "total_videos_activos": 8,
+      "total_videos_activos": 9,
       "canchas": [
         {
           "id": "Cancha1",
@@ -13822,15 +13822,17 @@
         {
           "id": "Cancha3",
           "nombre": "Cancha 3",
-          "total_videos_activos": 0,
+          "total_videos_activos": 1,
           "lados": [
             {
               "id": "LadoA",
               "nombre": "Lado A",
-              "count_activos": 0,
-              "count_vitrina": 18,
-              "generado_el": "2026-12-21T17:37:44.720207+00:00",
-              "videos": [],
+              "count_activos": 1,
+              "count_vitrina": 9,
+              "generado_el": "2026-12-22T04:29:31.453378+00:00",
+              "videos": [
+                "BreakPoint_Cancha3_LadoA_21122026_222650.mp4"
+              ],
               "videos_vitrina": [
                 "BreakPoint_Cancha3_LadoA_18122026_203210.mp4",
                 "BreakPoint_Cancha3_LadoA_18122026_091409.mp4",
@@ -13840,16 +13842,7 @@
                 "BreakPoint_Cancha3_LadoA_12122026_113843.mp4",
                 "BreakPoint_Cancha3_LadoA_10122026_093456.mp4",
                 "BreakPoint_Cancha3_LadoA_09122026_212813.mp4",
-                "BreakPoint_Cancha3_LadoA_08122026_124253.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_202526.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_185825.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_164906.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_122424.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_114006.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_110208.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_104547.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_104515.mp4",
-                "BreakPoint_Cancha3_LadoA_06122026_102956.mp4"
+                "BreakPoint_Cancha3_LadoA_08122026_124253.mp4"
               ]
             }
           ]
