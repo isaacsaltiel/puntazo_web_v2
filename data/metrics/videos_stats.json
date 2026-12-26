@@ -7741,6 +7741,12 @@
       "count": 2
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-26",
+      "count": 2
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "date": "2025-09-10",
@@ -11320,6 +11326,12 @@
     },
     {
       "loc": "breakpoint",
+      "can": "cancha1",
+      "hour": "11",
+      "count": 63
+    },
+    {
+      "loc": "breakpoint",
       "can": "cancha2",
       "hour": "20",
       "count": 62
@@ -11334,12 +11346,6 @@
       "loc": "scorpion",
       "can": "cancha1",
       "hour": "18",
-      "count": 61
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "11",
       "count": 61
     },
     {
@@ -30605,7 +30611,16 @@
         "ladoa": 1
       },
       "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-26",
+      "counts_por_lado": {
+        "ladoa": 2
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-26T14:30:52.018380+00:00"
+  "generated_at_utc": "2026-12-26T19:47:24.456731+00:00"
 }
