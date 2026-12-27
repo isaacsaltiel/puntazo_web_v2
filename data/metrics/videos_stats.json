@@ -4339,6 +4339,12 @@
       "count": 4
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-27",
+      "count": 4
+    },
+    {
       "loc": "Scorpion",
       "can": "Cancha1",
       "date": "2025-08-25",
@@ -11200,15 +11206,15 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha2",
-      "hour": "13",
+      "can": "cancha1",
+      "hour": "09",
       "count": 78
     },
     {
       "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "09",
-      "count": 77
+      "can": "cancha2",
+      "hour": "13",
+      "count": 78
     },
     {
       "loc": "breakpoint",
@@ -11277,15 +11283,15 @@
       "count": 69
     },
     {
-      "loc": "scorpion",
-      "can": "cancha1",
-      "hour": "19",
-      "count": 68
-    },
-    {
       "loc": "breakpoint",
       "can": "cancha1",
       "hour": "12",
+      "count": 69
+    },
+    {
+      "loc": "scorpion",
+      "can": "cancha1",
+      "hour": "19",
       "count": 68
     },
     {
@@ -11326,15 +11332,15 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha2",
-      "hour": "22",
+      "can": "cancha1",
+      "hour": "11",
       "count": 64
     },
     {
       "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "11",
-      "count": 63
+      "can": "cancha2",
+      "hour": "22",
+      "count": 64
     },
     {
       "loc": "breakpoint",
@@ -11553,15 +11559,15 @@
       "count": 44
     },
     {
-      "loc": "scorpion",
-      "can": "cancha1",
-      "hour": "09",
-      "count": 42
-    },
-    {
       "loc": "breakpoint",
       "can": "cancha1",
       "hour": "10",
+      "count": 43
+    },
+    {
+      "loc": "scorpion",
+      "can": "cancha1",
+      "hour": "09",
       "count": 42
     },
     {
@@ -30635,7 +30641,16 @@
         "ladoa": 4
       },
       "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-27",
+      "counts_por_lado": {
+        "ladoa": 4
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-27T14:55:26.998454+00:00"
+  "generated_at_utc": "2026-12-27T20:15:04.072622+00:00"
 }
