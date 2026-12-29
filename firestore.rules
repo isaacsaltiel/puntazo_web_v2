@@ -306,6 +306,29 @@ service cloud.firestore {
     }
 
     // ════════════════════════════════════════════════════
+    // Botones físicos (fw 2.7, 29-dic-2026) — telemetría que antes iba por MQTT.
+    // El botón no tiene sesión: solo puede escribir SU ficha, con estos campos y la hora
+    // del servidor. Los pulsos van por pending_pulses. La lectura es solo de servidor.
+    // ════════════════════════════════════════════════════
+    match /botones/{deviceId} {
+      allow read: if false;
+      allow create, update: if deviceId.matches('^(bp|ip|ws)-cancha[0-9]{1,2}$')
+        && request.resource.data.updated_at == request.time
+        && request.resource.data.fw is string
+        && request.resource.data.fw.size() < 24
+        && request.resource.data.faro is string
+        && request.resource.data.faro.size() < 400
+        && request.resource.data.keys().hasOnly(['club', 'fw', 'ip', 'rst', 'tsrc', 'faro',
+             'rssi', 'ch', 'tx', 'boot', 'up_s', 'heap', 'pend', 'ok', 'fallos',
+             'wifi_rec', 'relay_fwd', 'relay_ack', 'updated_at'])
+        && request.resource.data.club is string && request.resource.data.club.size() < 32
+        && request.resource.data.ip is string && request.resource.data.ip.size() < 20
+        && request.resource.data.rst is string && request.resource.data.rst.size() < 24
+        && request.resource.data.tsrc is string && request.resource.data.tsrc.size() < 8;
+      allow delete: if false;
+    }
+
+    // ════════════════════════════════════════════════════
     // NUEVO v100 Fase 3.C — Perfiles extendidos users/{uid}
     // ════════════════════════════════════════════════════
     match /users/{uid} {
