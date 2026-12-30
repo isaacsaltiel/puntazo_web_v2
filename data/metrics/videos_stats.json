@@ -1171,6 +1171,12 @@
       "count": 11
     },
     {
+      "loc": "breakpoint",
+      "can": "cancha4",
+      "date": "2026-12-29",
+      "count": 11
+    },
+    {
       "loc": "scorpion",
       "can": "cancha2",
       "date": "2025-09-05",
@@ -7783,6 +7789,12 @@
       "count": 2
     },
     {
+      "loc": "interpadel",
+      "can": "cancha6",
+      "date": "2026-12-29",
+      "count": 2
+    },
+    {
       "loc": "scorpion",
       "can": "cancha1",
       "date": "2025-09-10",
@@ -11147,6 +11159,24 @@
       "can": "cancha3",
       "date": "2026-12-24",
       "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-29",
+      "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha5",
+      "date": "2026-12-29",
+      "count": 1
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-29",
+      "count": 1
     }
   ],
   "by_hour_per_cancha": [
@@ -11236,15 +11266,15 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha2",
-      "hour": "13",
+      "can": "cancha3",
+      "hour": "21",
       "count": 78
     },
     {
       "loc": "breakpoint",
-      "can": "cancha3",
-      "hour": "21",
-      "count": 77
+      "can": "cancha2",
+      "hour": "13",
+      "count": 78
     },
     {
       "loc": "breakpoint",
@@ -11345,6 +11375,12 @@
     {
       "loc": "breakpoint",
       "can": "cancha1",
+      "hour": "11",
+      "count": 65
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
       "hour": "22",
       "count": 65
     },
@@ -11356,8 +11392,8 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha1",
-      "hour": "11",
+      "can": "cancha4",
+      "hour": "10",
       "count": 64
     },
     {
@@ -11403,12 +11439,6 @@
       "count": 60
     },
     {
-      "loc": "breakpoint",
-      "can": "cancha4",
-      "hour": "10",
-      "count": 60
-    },
-    {
       "loc": "scorpion",
       "can": "cancha1",
       "hour": "17",
@@ -11431,6 +11461,12 @@
       "can": "cancha2",
       "hour": "18",
       "count": 59
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha4",
+      "hour": "08",
+      "count": 58
     },
     {
       "loc": "breakpoint",
@@ -11460,12 +11496,6 @@
       "loc": "breakpoint",
       "can": "cancha4",
       "hour": "21",
-      "count": 54
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha4",
-      "hour": "08",
       "count": 54
     },
     {
@@ -12081,6 +12111,12 @@
       "count": 18
     },
     {
+      "loc": "interpadel",
+      "can": "cancha6",
+      "hour": "11",
+      "count": 18
+    },
+    {
       "loc": "wellstreet-pickleball",
       "can": "cancha2",
       "hour": "23",
@@ -12118,12 +12154,6 @@
     },
     {
       "loc": "interpadel",
-      "can": "cancha6",
-      "hour": "11",
-      "count": 17
-    },
-    {
-      "loc": "interpadel",
       "can": "cancha5",
       "hour": "21",
       "count": 17
@@ -12133,6 +12163,12 @@
       "can": "cancha2",
       "hour": "02",
       "count": 17
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha5",
+      "hour": "17",
+      "count": 16
     },
     {
       "loc": "breakpoint",
@@ -12202,8 +12238,8 @@
     },
     {
       "loc": "breakpoint",
-      "can": "cancha5",
-      "hour": "17",
+      "can": "cancha4",
+      "hour": "13",
       "count": 15
     },
     {
@@ -12390,12 +12426,6 @@
       "loc": "interpadel",
       "can": "cancha4",
       "hour": "11",
-      "count": 12
-    },
-    {
-      "loc": "breakpoint",
-      "can": "cancha4",
-      "hour": "13",
       "count": 12
     },
     {
@@ -13073,6 +13103,12 @@
     {
       "loc": "frondoso",
       "can": "cancha1",
+      "hour": "12",
+      "count": 5
+    },
+    {
+      "loc": "interpadel",
+      "can": "cancha6",
       "hour": "12",
       "count": 5
     },
@@ -13206,12 +13242,6 @@
       "loc": "frondoso",
       "can": "cancha1",
       "hour": "11",
-      "count": 4
-    },
-    {
-      "loc": "interpadel",
-      "can": "cancha6",
-      "hour": "12",
       "count": 4
     },
     {
@@ -30710,7 +30740,52 @@
         "ladoa": 3
       },
       "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha4",
+      "date": "2026-12-29",
+      "counts_por_lado": {
+        "ladoa": 11
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha1",
+      "date": "2026-12-29",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
+    },
+    {
+      "loc": "interpadel",
+      "can": "cancha6",
+      "date": "2026-12-29",
+      "counts_por_lado": {
+        "ladoa": 2
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha5",
+      "date": "2026-12-29",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
+    },
+    {
+      "loc": "breakpoint",
+      "can": "cancha3",
+      "date": "2026-12-29",
+      "counts_por_lado": {
+        "ladoa": 1
+      },
+      "diff": 0
     }
   ],
-  "generated_at_utc": "2026-12-29T05:06:13.568260+00:00"
+  "generated_at_utc": "2026-12-30T03:55:40.059610+00:00"
 }
