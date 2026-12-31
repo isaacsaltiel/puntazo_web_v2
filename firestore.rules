@@ -310,9 +310,36 @@ service cloud.firestore {
     // El botón no tiene sesión: solo puede escribir SU ficha, con estos campos y la hora
     // del servidor. Los pulsos van por pending_pulses. La lectura es solo de servidor.
     // ════════════════════════════════════════════════════
+    // Firmware 3.x (universal): el dueño configura el botón desde su teléfono.
+    function esAdminBotones() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('flags', {}).get('isAdmin', false) == true;
+    }
+    // Código del club -> nombre exacto, prefijo y canchas. Se lee UNO sabiendo el código; nunca la lista.
+    match /botones_codigos/{codigo} {
+      allow get: if true;
+      allow list, write: if esAdminBotones();
+    }
+    // Qué placa ocupa cada cancha (una cancha = un botón).
+    match /botones_canchas/{deviceId} {
+      allow get: if true;
+      allow list, delete: if esAdminBotones();
+      allow create, update: if deviceId.matches('^[a-z]{2,6}-cancha[0-9]{1,2}$')
+        && request.resource.data.keys().hasOnly(['hw', 'club', 'updated_at'])
+        && request.resource.data.keys().hasAll(['hw', 'club', 'updated_at'])
+        && request.resource.data.hw is string && request.resource.data.hw.matches('^([0-9A-F]{12})?$')
+        && request.resource.data.club is string && request.resource.data.club.size() < 32
+        && request.resource.data.updated_at == request.time;
+    }
+    // Órdenes del panel a un botón (identificar, reiniciar, cambiar de cancha). El botón solo lee la suya.
+    match /botones_ordenes/{hw} {
+      allow get: if true;
+      allow list, write: if esAdminBotones();
+    }
     match /botones/{deviceId} {
-      allow read: if false;
-      allow create, update: if deviceId.matches('^(bp|ip|ws)-cancha[0-9]{1,2}$')
+      allow read: if esAdminBotones();
+      allow create, update: if deviceId.matches('^[a-z]{2,6}-cancha[0-9]{1,2}$')
         && request.resource.data.updated_at == request.time
         && request.resource.data.fw is string
         && request.resource.data.fw.size() < 24
@@ -320,7 +347,9 @@ service cloud.firestore {
         && request.resource.data.faro.size() < 400
         && request.resource.data.keys().hasOnly(['club', 'fw', 'ip', 'rst', 'tsrc', 'faro',
              'rssi', 'ch', 'tx', 'boot', 'up_s', 'heap', 'pend', 'ok', 'fallos',
-             'wifi_rec', 'relay_fwd', 'relay_ack', 'updated_at'])
+             'wifi_rec', 'relay_fwd', 'relay_ack', 'updated_at', 'hw', 'red'])
+        && request.resource.data.get('hw', '') is string && request.resource.data.get('hw', '').size() < 13
+        && request.resource.data.get('red', '') is string && request.resource.data.get('red', '').size() < 33
         && request.resource.data.club is string && request.resource.data.club.size() < 32
         && request.resource.data.ip is string && request.resource.data.ip.size() < 20
         && request.resource.data.rst is string && request.resource.data.rst.size() < 24
